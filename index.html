@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Boleta de Notas</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f4f6f9;
+        }
+        /* Custom subtle scrollbar for tables on small screens */
+        .table-scroll::-webkit-scrollbar {
+            height: 6px;
+        }
+        .table-scroll::-webkit-scrollbar-track {
+            background: #f1f5f9;
+            border-radius: 4px;
+        }
+        .table-scroll::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        .table-scroll::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+    </style>
+</head>
+<body class="text-slate-700 antialiased min-h-screen p-3 sm:p-6 md:p-8 flex flex-col items-center">
+
+    <!-- Main Container -->
+    <main class="w-full max-w-[1380px] space-y-5">
+
+        <!-- 1. Top Student Info Card -->
+        <section class="bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden">
+            <div class="overflow-x-auto table-scroll">
+                <table class="w-full text-left border-collapse min-w-[780px]">
+                    <thead>
+                        <tr class="bg-[#f1f3f6] border-b border-gray-200 text-[#334155] text-[13px] font-semibold">
+                            <th class="py-3 px-4 w-[24%]">Nombre</th>
+                            <th class="py-3 px-4 w-[14%]">Código Interno</th>
+                            <th class="py-3 px-4 w-[13%]">Escuela</th>
+                            <th class="py-3 px-4 w-[19%]">Filial</th>
+                            <th class="py-3 px-4 w-[10%]">Periodo</th>
+                            <th class="py-3 px-4 w-[20%]">Fecha Impresión</th>
+                        </tr>
+                    </thead>
+                    <tbody class="text-[13px] text-[#334155]">
+                        <tr class="hover:bg-slate-50 transition-colors">
+                            <td class="py-3.5 px-4 font-normal">TAPIA MERCADO, HENRY DANIEL</td>
+                            <td class="py-3.5 px-4">7000390108</td>
+                            <td class="py-3.5 px-4">MEDICINA</td>
+                            <td class="py-3.5 px-4">UCV CAMPUS TRUJILLO</td>
+                            <td class="py-3.5 px-4">202602</td>
+                            <td class="py-3.5 px-4">Jueves, 17 de Diciembre de 2026</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- 2. Main Grades Card -->
+        <section class="bg-white rounded-lg shadow-sm border border-gray-200 overflow-hidden">
+            <div class="overflow-x-auto table-scroll">
+                <table class="w-full text-left border-collapse min-w-[1050px]">
+                    <!-- Section Header: Asignaturas Obligatorias -->
+                    <thead>
+                        <tr class="bg-[#eef1f5] border-b border-gray-200">
+                            <th colspan="12" class="py-3 px-4 text-center text-[13.5px] font-semibold text-[#334155]">
+                                Asignaturas Obligatorias
+                            </th>
+                        </tr>
+                        <!-- Column Headers -->
+                        <tr class="bg-[#f4f6f9] border-b border-gray-200 text-[#334155] text-[12.5px] font-semibold">
+                            <th class="py-2.5 px-3 text-center w-[7%]">Código</th>
+                            <th class="py-2.5 px-3 text-center w-[6%]">Créditos</th>
+                            <th class="py-2.5 px-3 text-left w-[22%]">Docente</th>
+                            <th class="py-2.5 px-2 text-center w-[5%]">Sección</th>
+                            <th class="py-2.5 px-2 text-center w-[4%]">Vez</th>
+                            <th class="py-2.5 px-2 text-center w-[4%]">Ciclo</th>
+                            <th class="py-2.5 px-3 text-left w-[23%]">Asignatura</th>
+                            <th class="py-2.5 px-2 text-center w-[5.5%]">Nota 1</th>
+                            <th class="py-2.5 px-2 text-center w-[5.5%]">Nota 2</th>
+                            <th class="py-2.5 px-2 text-center w-[5.5%]">Nota 3</th>
+                            <th class="py-2.5 px-2 text-center w-[6%]">Promedio</th>
+                            <th class="py-2.5 px-3 text-center w-[6.5%]">Estado</th>
+                        </tr>
+                    </thead>
+
+                    <!-- Courses Body -->
+                    <tbody class="text-[12.5px] text-[#334155] divide-y divide-gray-200">
+                        <!-- Row 1 -->
+                        <tr class="hover:bg-slate-50 transition-colors">
+                            <td class="py-3 px-3 text-center whitespace-nowrap">SEE2E203</td>
+                            <td class="py-3 px-3 text-center whitespace-nowrap">5.0</td>
+                            <td class="py-3 px-3 text-left">RODRIGUEZ SALVATIERRA, ALVARO DAVID</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">A2</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">1</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">2</td>
+                            <td class="py-3 px-3 text-left">CAMBIO CLIMÁTICO Y GESTIÓN DE RIESGOS</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">14.2</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">13.72</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">15.28</td>
+                            <td class="py-3 px-2 text-center font-medium whitespace-nowrap">14</td>
+                            <td class="py-3 px-3 text-center font-semibold text-[#2e7d32] whitespace-nowrap">Aprobado</td>
+                        </tr>
+                        <!-- Row 2 -->
+                        <tr class="hover:bg-slate-50 transition-colors">
+                            <td class="py-3 px-3 text-center whitespace-nowrap">GPE2G203</td>
+                            <td class="py-3 px-3 text-center whitespace-nowrap">4.0</td>
+                            <td class="py-3 px-3 text-left">BUSTAMANTE PAREDES, ALEX</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">A24</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">1</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">2</td>
+                            <td class="py-3 px-3 text-left">CÁTEDRA VALLEJO</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">15.75</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">17.7</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">16.95</td>
+                            <td class="py-3 px-2 text-center font-medium whitespace-nowrap">17</td>
+                            <td class="py-3 px-3 text-center font-semibold text-[#2e7d32] whitespace-nowrap">Aprobado</td>
+                        </tr>
+                        <!-- Row 3 -->
+                        <tr class="hover:bg-slate-50 transition-colors">
+                            <td class="py-3 px-3 text-center whitespace-nowrap">GPE2G204</td>
+                            <td class="py-3 px-3 text-center whitespace-nowrap">2.0</td>
+                            <td class="py-3 px-3 text-left">CHAVEZ CASTAÑEDA, LOURDES MARGARITA</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">A3</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">1</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">2</td>
+                            <td class="py-3 px-3 text-left">INGLÉS II</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">17.12</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">16.78</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">17.95</td>
+                            <td class="py-3 px-2 text-center font-medium whitespace-nowrap">17</td>
+                            <td class="py-3 px-3 text-center font-semibold text-[#2e7d32] whitespace-nowrap">Aprobado</td>
+                        </tr>
+                        <!-- Row 4 -->
+                        <tr class="hover:bg-slate-50 transition-colors">
+                            <td class="py-3 px-3 text-center whitespace-nowrap">SEE2L202</td>
+                            <td class="py-3 px-3 text-center whitespace-nowrap">4.0</td>
+                            <td class="py-3 px-3 text-left">CABEZA RODRIGUEZ, JULIO SANTIAGO</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">B3</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">1</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">2</td>
+                            <td class="py-3 px-3 text-left">QUÍMICA</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">15.5</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">12.75</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">11.98</td>
+                            <td class="py-3 px-2 text-center font-medium whitespace-nowrap">15</td>
+                            <td class="py-3 px-3 text-center font-semibold text-[#2e7d32] whitespace-nowrap">Aprobado</td>
+                        </tr>
+                        <!-- Row 5 -->
+                        <tr class="hover:bg-slate-50 transition-colors">
+                            <td class="py-3 px-3 text-center whitespace-nowrap">SEE2E204</td>
+                            <td class="py-3 px-3 text-center whitespace-nowrap">5.0</td>
+                            <td class="py-3 px-3 text-left">CASTAGNOLA SÁNCHEZ, SOFIA ELENA</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">A2</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">1</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">2</td>
+                            <td class="py-3 px-3 text-left">SALUD PÚBLICA</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">13.86</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">16.68</td>
+                            <td class="py-3 px-2 text-center whitespace-nowrap">16.73</td>
+                            <td class="py-3 px-2 text-center font-medium whitespace-nowrap">16</td>
+                            <td class="py-3 px-3 text-center font-semibold text-[#2e7d32] whitespace-nowrap">Aprobado</td>
+                        </tr>
+
+                        <!-- 3. Sub-header: Asignaturas Electivas (empty section) -->
+                        <tr class="bg-[#eef1f5]">
+                            <td colspan="12" class="py-2.5 px-4 text-center text-[13px] font-semibold text-[#334155]">
+                                Asignaturas Electivas
+                            </td>
+                        </tr>
+                    </tbody>
+
+                    <!-- 4. Summary Footer: Suma de Créditos -->
+                    <tfoot>
+                        <tr class="border-t border-gray-200">
+                            <td colspan="9" class="py-3 px-4 bg-[#f4f6f9] text-[13px] font-semibold text-[#334155] border-r border-gray-200">
+                                Suma de Créditos
+                            </td>
+                            <td colspan="3" class="py-3 px-4 bg-white text-center text-[13px] font-semibold text-[#334155]">
+                                20.0
+                            </td>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+        </section>
+
+    </main>
+
+</body>
+</html>
